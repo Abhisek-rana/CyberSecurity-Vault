@@ -14,19 +14,15 @@ On Debian/Kali-based systems, we use **vsftpd** (Very Secure FTP Daemon):
 ```
 
 2. **Enable and Start:**
-    
-    Bash
-    
-    ```
+ 
+    ```bash
     sudo systemctl enable vsftpd
     sudo systemctl start vsftpd
     ```
     
 3. **Check Status:**
-    
-    Bash
-    
-    ```
+
+    ```bash
     sudo systemctl status vsftpd
     ```
     
