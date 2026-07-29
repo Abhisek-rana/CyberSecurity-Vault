@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "911c9884f3f8c336",
+        "id": "81fd6ccd5e342795",
         "type": "tabs",
         "children": [
           {
-            "id": "3a7ee789af70852b",
+            "id": "28c50198d93c52dd",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -177,8 +177,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3a7ee789af70852b",
+  "active": "28c50198d93c52dd",
   "lastOpenFiles": [
+    "Container-&-Cloud-Native-Security/README.md",
+    "Cybersec_Writeups/NPT/11 Year of the Dog.md",
     "Linux-For-Offensive-Security/12-Linux-Networking-Firewalls.md",
     "Linux-For-Offensive-Security/11-Shell-Stabilization.md",
     "Linux-For-Offensive-Security/07-Networking-and-Connections.md",
@@ -204,11 +206,9 @@
     "CEH/Module-08-Network-Sniffing/README.md",
     "Linux-For-Offensive-Security/01-Virtualization-Basics.md",
     "Linux-For-Offensive-Security/Readme.md",
-    "CEH/Module-20-Cryptography/README.md",
     "Linux-For-Offensive-Security",
     "WebApplication_PenetrationTesting/OWASP_Top_10/A08 - Software or Data Integrity Failures",
     "Privilege_Escalation",
-    "Blue.md",
     "Container-&-Cloud-Native-Security",
     "TryHackme_Writeups",
     "Cybersec_Writeups/NPT/Assets/137.png",
