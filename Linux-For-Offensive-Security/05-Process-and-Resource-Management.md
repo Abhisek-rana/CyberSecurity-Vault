@@ -109,8 +109,13 @@ Cronjobs are tasks scheduled to run automatically at specific times.
 ### VAPT Perspective:
 If you find a script running via cron as root, and you have write access to it, you can overwrite the script with your own code (e.g., a reverse shell payload). When the cronjob triggers, your code will execute with root privileges (Privilege Escalation).
 
-### Check for Crons:
-```bash
+### Check for Crons: 
+
+``` bash
 cat /etc/crontab
 ls -la /etc/cron.*
 crontab -l
+```
+
+
+---
