@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Linux-For-Offensive-Security/08-Users, Groups, & Core System Files.md",
+                "file": "WebApplication_PenetrationTesting/OWASP_Top_10/A05 – Injection/Readme.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "08-Users, Groups, & Core System Files"
+              "title": "Readme"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -183,10 +185,14 @@
   },
   "active": "b66217b22b261edb",
   "lastOpenFiles": [
+    "WebApplication_PenetrationTesting/OWASP_Top_10/A04 – Cryptographic Failures/Readme.md",
+    "WebApplication_PenetrationTesting/OWASP_Top_10/A03 – Software Supply Chain Failures/Readme.md",
+    "WebApplication_PenetrationTesting/OWASP_Top_10/A02 – Security Misconfiguration/Readme.md",
+    "WebApplication_PenetrationTesting/OWASP_Top_10/A01- Broken Access Control/A01-Broken-Access-Control.md",
+    "Linux-For-Offensive-Security/08-Users, Groups, & Core System Files.md",
     "Linux-For-Offensive-Security/13-SMB-Samba-Server.md",
     "Linux-For-Offensive-Security/10-Postfix (SMTP) Server Setup & Enumeration.md",
     "Linux-For-Offensive-Security/09-Server-Setup-FTP.md",
-    "Linux-For-Offensive-Security/08-Users, Groups, & Core System Files.md",
     "Linux-For-Offensive-Security/05-Process-and-Resource-Management.md",
     "Linux-For-Offensive-Security/07-Networking-and-Connections.md",
     "Linux-For-Offensive-Security/06-Text-Manipulation-and-Piping.md",
@@ -200,11 +206,7 @@
     "Linux-For-Offensive-Security/02- The Linux File System Hierarchy (Hacker's Perspective) 📂☠️.md",
     "WebApplication_PenetrationTesting/Methodology/WAPT_Methodology.md",
     "WebApplication_PenetrationTesting/01_Web_Basics/Web_Architecture_&_HTTP_Core.md",
-    "WebApplication_PenetrationTesting/OWASP_Top_10/A02 – Security Misconfiguration/Readme.md",
-    "WebApplication_PenetrationTesting/OWASP_Top_10/A04 – Cryptographic Failures/Readme.md",
     "WebApplication_PenetrationTesting/OWASP_Top_10/A05 – Injection/Readme.md",
-    "WebApplication_PenetrationTesting/OWASP_Top_10/A01- Broken Access Control/A01-Broken-Access-Control.md",
-    "WebApplication_PenetrationTesting/OWASP_Top_10/A03 – Software Supply Chain Failures/Readme.md",
     "WebApplication_PenetrationTesting/OWASP_Top_10/A01- Broken Access Control/SSRF(Server Side Request Forgery)",
     "CEH/Module-08-Network-Sniffing/03-ARP-Spoofing-and-MITM.md.md",
     "CEH/Module-08-Network-Sniffing/01-Sniffing-Foundations.md.md",
