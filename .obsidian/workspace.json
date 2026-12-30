@@ -23,8 +23,26 @@
               "icon": "lucide-file",
               "title": "vulnbank all report_"
             }
+          },
+          {
+            "id": "9f7d104383fbe714",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/abhis/Desktop/vulnbank all report_.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "vulnbank all report_"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -187,7 +205,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "62148458ef168374",
+  "active": "9f7d104383fbe714",
   "lastOpenFiles": [
     "Untitled 1.canvas",
     "2026-12-04.md",
