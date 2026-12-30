@@ -23,8 +23,26 @@
               "icon": "lucide-file",
               "title": "vulnbank all report_"
             }
+          },
+          {
+            "id": "0c58142c1fe9e579",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Active-Directory-Zero-to-Hero/01-AD-Introduction.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "01-AD-Introduction"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -187,9 +205,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "62148458ef168374",
+  "active": "0c58142c1fe9e579",
   "lastOpenFiles": [
     "file:C:/Users/abhis/Desktop/vulnbank all report_.md",
+    "Active-Directory-Zero-to-Hero/01-AD-Introduction.md",
+    "Active-Directory-Zero-to-Hero/Readme.md",
     "Untitled 1.canvas",
     "2026-12-04.md",
     "Untitled.canvas",
@@ -215,8 +235,6 @@
     "Linux-For-Offensive-Security/04-Users-Groups-and-Permissions.md",
     "Linux-For-Offensive-Security/03-Navigation-and-File-Operations.md",
     "Linux-For-Offensive-Security/02- The Linux File System Hierarchy (Hacker's Perspective) 📂☠️.md",
-    "WebApplication_PenetrationTesting/Methodology/WAPT_Methodology.md",
-    "WebApplication_PenetrationTesting/01_Web_Basics/Web_Architecture_&_HTTP_Core.md",
     "WebApplication_PenetrationTesting/OWASP_Top_10/A01- Broken Access Control/SSRF(Server Side Request Forgery)",
     "Linux-For-Offensive-Security",
     "WebApplication_PenetrationTesting/OWASP_Top_10/A08 - Software or Data Integrity Failures",
